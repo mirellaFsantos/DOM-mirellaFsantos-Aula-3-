@@ -1,4 +1,3 @@
-script.js
 // Seletores DOM
 const taskForm = document.getElementById('taskForm');
 const taskInput = document.getElementById('taskInput');
